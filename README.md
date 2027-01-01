@@ -12,9 +12,10 @@ It is a CSV file in UTF-8, with a header. Import the barcode as text, or a sprea
 - [Open Food Facts](https://world.openfoodfacts.org), made by its contributors, under the
   [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/)
 - [USDA FoodData Central](https://fdc.nal.usda.gov), Branded Foods, in the public domain
+- Veggie Scan: new products and corrected ingredients, from photos of labels that people sent with the app. We review each one before we add it
 
-We combined both lists, with the newest ingredients for each barcode, and kept only products with an English or Japanese ingredient list. We also
-corrected or added the ingredients of some products, from photos of their labels.
+We combined both lists, with the newest ingredients for each barcode, and kept only products with an English or Japanese ingredient list. What we
+reviewed ourselves replaces what the other two say about that product.
 
 ## License
 
