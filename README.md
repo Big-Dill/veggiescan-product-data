@@ -2,10 +2,10 @@
 
 The product list of the Veggie Scan app: barcode, name, brand and ingredients of about 790,000 food products.
 
-**[Download the newest list](https://github.com/SMcClelland/veggiescan-product-data/releases/latest/download/veggiescan-products.zip)** (about 66 MB, 276 MB unpacked)
+**[Download the newest list](https://github.com/Big-Dill/veggiescan-product-data/releases/latest/download/veggiescan-products.zip)** (about 66 MB, 276 MB unpacked)
 
 It is a CSV file in UTF-8, with a header. Import the barcode as text, or a spreadsheet drops the zeros it starts with. Older versions are under
-[Releases](https://github.com/SMcClelland/veggiescan-product-data/releases).
+[Releases](https://github.com/Big-Dill/veggiescan-product-data/releases).
 
 ## Where it comes from
 
